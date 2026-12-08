@@ -1,0 +1,5 @@
+metric,description,n_firms,tier_medians_t1_to_t5,monotonic_across_tiers,kruskal_wallis_h,kruskal_wallis_p,spearman_rho_vs_tier_rank,spearman_p,t1_vs_t5_mannwhitney_p,significant_at_5pct_kw
+bullwhip_ratio,Firm bullwhip ratio Var(Prod YoY)/Var(COGS YoY),33,2.23 / 1.33 / 1.71 / 1.49 / 1.27,False,5.436,0.2454,-0.213,0.233,0.1807,False
+dio_swing_days,2022-23 peak DIO minus 2021 average DIO (days),33,96.95 / 43.20 / 21.80 / 18.50 / 18.50,True,14.709,0.0053,-0.589,0.0003,0.0012,True
+latest_dio_days,Latest-quarter DIO (days),33,98.05 / 95.60 / 55.25 / 61.00 / 51.20,False,10.278,0.036,-0.446,0.0093,0.1014,True
+latest_ccc_days,Latest-quarter CCC (days),33,83.70 / 103.20 / 69.75 / 88.30 / 41.50,False,10.733,0.0297,-0.341,0.052,0.4452,True

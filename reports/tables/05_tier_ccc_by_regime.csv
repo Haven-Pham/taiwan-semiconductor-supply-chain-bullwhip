@@ -1,0 +1,16 @@
+tier,tier_rank,regime,median_dio,median_dso,median_dpo,median_ccc,median_gm
+T1_IC_Design,1,2019-2021 Pre-Glut,65.3,57.6,64.1,54.4,44.8
+T1_IC_Design,1,2022-2023 Inventory Glut,109.9,47.3,60.9,96.4,47.5
+T1_IC_Design,1,2024-2026 AI Boom,68.5,51.3,61.5,61.2,46.4
+T2_Foundry_Memory,2,2019-2021 Pre-Glut,77.3,52.8,26.0,95.0,36.4
+T2_Foundry_Memory,2,2022-2023 Inventory Glut,89.3,51.9,34.5,117.6,39.9
+T2_Foundry_Memory,2,2024-2026 AI Boom,92.1,50.3,32.4,115.2,30.0
+T3_OSAT_Equip,3,2019-2021 Pre-Glut,44.0,73.4,32.9,71.4,21.2
+T3_OSAT_Equip,3,2022-2023 Inventory Glut,55.2,77.7,33.1,86.9,19.6
+T3_OSAT_Equip,3,2024-2026 AI Boom,48.8,78.3,37.5,79.8,18.5
+T4_PCB_Components,4,2019-2021 Pre-Glut,60.3,76.7,77.1,79.9,24.4
+T4_PCB_Components,4,2022-2023 Inventory Glut,64.9,74.6,74.1,91.4,29.3
+T4_PCB_Components,4,2024-2026 AI Boom,62.5,70.9,69.2,88.1,29.4
+T5_ODM_EMS_IPC,5,2019-2021 Pre-Glut,47.9,58.3,57.4,44.8,5.8
+T5_ODM_EMS_IPC,5,2022-2023 Inventory Glut,56.1,57.5,56.8,55.9,6.5
+T5_ODM_EMS_IPC,5,2024-2026 AI Boom,53.9,56.1,61.6,49.7,6.3

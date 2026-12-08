@@ -1,0 +1,172 @@
+{
+  "universe": {
+    "total_companies": 35,
+    "physical_inventory_companies": 33,
+    "excluded_pure_ip_companies": [
+      "3529",
+      "3264"
+    ],
+    "twse_companies": 30,
+    "tpex_companies": 5,
+    "quarters_range": "2019Q1 to 2026Q3",
+    "latest_quarter": "2026Q3",
+    "latest_monthly_rev_ym": "2026-11",
+    "company_quarter_obs": 1085,
+    "monthly_rev_obs": 3730
+  },
+  "reconciliation": {
+    "mops_vs_ifrs_matched_quarters": 1085,
+    "mops_vs_ifrs_median_abs_diff_pct": 0.0,
+    "mops_vs_ifrs_within_1pct_share": 99.54,
+    "twse_openapi_checked_firms": 30,
+    "twse_openapi_latest_ym": "2026-10",
+    "twse_openapi_max_abs_diff_pct": 0.0
+  },
+  "bullwhip": {
+    "firms_with_bullwhip_gt_1": 30,
+    "share_firms_bw_gt_1_pct": 90.9,
+    "overall_median_bullwhip": 1.491,
+    "highest_bw_tier": "T1_IC_Design",
+    "highest_bw_tier_median": 2.228,
+    "lowest_bw_tier": "T5_ODM_EMS_IPC",
+    "lowest_bw_tier_median": 1.269
+  },
+  "tier_significance": {
+    "bullwhip_ratio": {
+      "tier_medians_t1_to_t5": "2.23 / 1.33 / 1.71 / 1.49 / 1.27",
+      "monotonic": false,
+      "kruskal_wallis_p": 0.2454,
+      "spearman_rho_vs_tier_rank": -0.213,
+      "spearman_p": 0.233,
+      "t1_vs_t5_mannwhitney_p": 0.1807
+    },
+    "dio_swing_days": {
+      "tier_medians_t1_to_t5": "96.95 / 43.20 / 21.80 / 18.50 / 18.50",
+      "monotonic": true,
+      "kruskal_wallis_p": 0.0053,
+      "spearman_rho_vs_tier_rank": -0.589,
+      "spearman_p": 0.0003,
+      "t1_vs_t5_mannwhitney_p": 0.0012
+    },
+    "latest_dio_days": {
+      "tier_medians_t1_to_t5": "98.05 / 95.60 / 55.25 / 61.00 / 51.20",
+      "monotonic": false,
+      "kruskal_wallis_p": 0.036,
+      "spearman_rho_vs_tier_rank": -0.446,
+      "spearman_p": 0.0093,
+      "t1_vs_t5_mannwhitney_p": 0.1014
+    },
+    "latest_ccc_days": {
+      "tier_medians_t1_to_t5": "83.70 / 103.20 / 69.75 / 88.30 / 41.50",
+      "monotonic": false,
+      "kruskal_wallis_p": 0.0297,
+      "spearman_rho_vs_tier_rank": -0.341,
+      "spearman_p": 0.052,
+      "t1_vs_t5_mannwhitney_p": 0.4452
+    }
+  },
+  "working_capital_latest": {
+    "tier_summary": [
+      {
+        "tier": "T1_IC_Design",
+        "median_bullwhip_ratio": 2.228,
+        "latest_median_dio_days": 98.0,
+        "latest_median_dso_days": 47.4,
+        "latest_median_dpo_days": 68.6,
+        "latest_median_ccc_days": 83.7,
+        "latest_median_gm_pct": 44.41
+      },
+      {
+        "tier": "T2_Foundry_Memory",
+        "median_bullwhip_ratio": 1.335,
+        "latest_median_dio_days": 95.6,
+        "latest_median_dso_days": 47.6,
+        "latest_median_dpo_days": 34.7,
+        "latest_median_ccc_days": 103.2,
+        "latest_median_gm_pct": 66.41
+      },
+      {
+        "tier": "T3_OSAT_Equip",
+        "median_bullwhip_ratio": 1.708,
+        "latest_median_dio_days": 55.3,
+        "latest_median_dso_days": 69.9,
+        "latest_median_dpo_days": 45.6,
+        "latest_median_ccc_days": 69.7,
+        "latest_median_gm_pct": 23.06
+      },
+      {
+        "tier": "T4_PCB_Components",
+        "median_bullwhip_ratio": 1.488,
+        "latest_median_dio_days": 61.0,
+        "latest_median_dso_days": 68.0,
+        "latest_median_dpo_days": 70.9,
+        "latest_median_ccc_days": 88.3,
+        "latest_median_gm_pct": 34.08
+      },
+      {
+        "tier": "T5_ODM_EMS_IPC",
+        "median_bullwhip_ratio": 1.269,
+        "latest_median_dio_days": 51.2,
+        "latest_median_dso_days": 48.8,
+        "latest_median_dpo_days": 64.3,
+        "latest_median_ccc_days": 41.5,
+        "latest_median_gm_pct": 5.9
+      }
+    ],
+    "highest_ccc_tier": "T2_Foundry_Memory",
+    "highest_ccc_days": 103.2,
+    "lowest_ccc_tier": "T5_ODM_EMS_IPC",
+    "lowest_ccc_days": 41.5
+  },
+  "early_warning_oos": {
+    "prefiling_dio_auc": 0.546,
+    "prefiling_dio_auc_ci95": [
+      0.434,
+      0.647
+    ],
+    "prefiling_dio_lift": 2.02,
+    "prefiling_dio_lift_ci95_low": 1.35,
+    "prefiling_dio_precision_pct": 33.33,
+    "prefiling_dio_alert_hits": "18/54",
+    "prefiling_dio_base_rate_pct": 16.53,
+    "prefiling_dio_rule_precision_pct": 29.73,
+    "prefiling_dio_rule_lift": 1.8,
+    "prefiling_gm_auc": 0.595,
+    "prefiling_gm_auc_ci95": [
+      0.45,
+      0.728
+    ],
+    "prefiling_gm_lift": 1.34,
+    "next_q_dio_auc": 0.538,
+    "next_q_dio_auc_ci95": [
+      0.433,
+      0.646
+    ],
+    "next_q_dio_lift": 1.63,
+    "next_q_dio_rule_precision_pct": 34.09,
+    "next_q_dio_rule_lift": 2.06,
+    "next_q_dio_rule_lift_ci95_low": 1.32,
+    "next_q_dio_rule_hits": "15/44",
+    "tasks_with_auc_ci_excluding_05": 0
+  },
+  "ai_divergence": {
+    "ai_firms_n": 16,
+    "mature_firms_n": 17,
+    "ai_median_rev_growth_23_to_26_pct": 85.8,
+    "mature_median_rev_growth_23_to_26_pct": 48.0,
+    "rev_growth_mannwhitney_p": 0.02436,
+    "ai_median_dio_2026": 67.3,
+    "mature_median_dio_2026": 75.4,
+    "dio_2026_mannwhitney_p": 0.09749,
+    "ai_median_gm_delta_pp": 4.8,
+    "mature_median_gm_delta_pp": 3.95,
+    "gm_delta_mannwhitney_p": 0.89967,
+    "classification_note": "ai_exposure labels assigned ex post (2026), not pre-registered",
+    "same_season_ai_median_rev_growth_pct": 85.6,
+    "same_season_mature_median_rev_growth_pct": 48.5,
+    "same_season_mannwhitney_p": 0.02016,
+    "leave_one_out_p_min": 0.00788,
+    "leave_one_out_p_max": 0.03997,
+    "single_label_flip_share_p_above_005_pct": 39.4
+  }
+}

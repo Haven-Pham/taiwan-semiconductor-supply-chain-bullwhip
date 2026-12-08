@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taiwan Semiconductor &amp; Electronics Supply Chain Bullwhip &amp; CCC Benchmark</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231D4E89'/%3E%3Cpath d='M6 22 L12 14 L18 18 L26 9' fill='none' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="top-row">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">100% Real Official TWSE · TPEx · MOPS · MOEA Data (2019–2026)</p>
+          <h1 data-i18n="title">Taiwan Semiconductor &amp; Electronics Supply Chain Bullwhip &amp; CCC Benchmark</h1>
+          <p class="lede" data-i18n="lede">
+            35 flagship Taiwanese listed &amp; OTC companies across 5 supply-chain tiers (IC Design → Foundry/Memory → OSAT/Equip → PCB/Components → ODM/EMS): real empirical bullwhip amplification, Cash Conversion Cycle (DIO/DSO/DPO), out-of-sample monthly revenue (月營收) early-warning tests, and 2024–2026 AI divergence.
+          </p>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language">
+            <button id="btn-en" aria-pressed="true">EN</button>
+            <button id="btn-zh" aria-pressed="false">繁體中文</button>
+          </div>
+          <button id="btn-theme" class="ghost" aria-pressed="false" data-i18n="themeBtn">Dark mode</button>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Sections">
+        <a href="#sec-bullwhip" data-i18n="navBw">1. 5-Tier Bullwhip</a>
+        <a href="#sec-ccc" data-i18n="navCcc">2. Working Capital (CCC)</a>
+        <a href="#sec-ew" data-i18n="navEw">3. Monthly Revenue Signal</a>
+        <a href="#sec-ai" data-i18n="navAi">4. AI Divergence</a>
+        <a href="#sec-firms" data-i18n="navFirms">5. 35-Firm Explorer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="kpis" id="kpi-strip" aria-label="Headline KPIs"></section>
+    <p class="note" id="recon-note"></p>
+
+    <section class="block" id="sec-bullwhip">
+      <h2 data-i18n="hBw">1. Empirical Bullwhip Across 5 Taiwan Supply Chain Tiers (2019–2026)</h2>
+      <p class="takeaway" id="takeaway-bw"></p>
+      <div class="grid two">
+        <div class="card">
+          <h3 data-i18n="cBwRatio">Bullwhip Ratio: Var(Implied Production YoY) / Var(COGS YoY)</h3>
+          <div class="svg-wrap" id="chart-bullwhip"></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cDioSwing">2022–2023 Inventory Glut Swing (Peak DIO − 2021 Avg, Days)</h3>
+          <div class="svg-wrap" id="chart-dio-swing"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="sec-ccc">
+      <h2 data-i18n="hCcc">2. Working-Capital Burden (CCC = DIO + DSO − DPO) &amp; DIO Trajectory</h2>
+      <p class="takeaway" id="takeaway-ccc"></p>
+      <div class="filters">
+        <span class="pick" data-i18n="lblRegime">Regime:</span>
+        <div class="seg" role="group" aria-label="Regime">
+          <button data-reg="2019-2021 Pre-Glut" aria-pressed="false" data-i18n="reg1">2019–21 Pre-Glut</button>
+          <button data-reg="2022-2023 Inventory Glut" aria-pressed="false" data-i18n="reg2">2022–23 Glut</button>
+          <button data-reg="2024-2026 AI Boom" aria-pressed="true" data-i18n="reg3">2024–26 AI Boom</button>
+        </div>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h3 id="ccc-chart-title">Tier Working Capital Breakdown (DIO, DSO, −DPO &amp; Net CCC)</h3>
+          <div class="svg-wrap" id="chart-ccc"></div>
+        </div>
+        <div class="card">
+          <h3 id="dio-traj-title" data-i18n="cDioTraj">Quarterly Median DIO Trajectory</h3>
+          <div class="svg-wrap" id="chart-dio-traj"></div>
+          <div class="legend" id="legend-dio-traj"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="sec-ew">
+      <h2 data-i18n="hEw">3. Monthly Revenue (月營收) Early-Warning Test (Frozen Out-of-Sample 2024–2026)</h2>
+      <p class="takeaway" id="takeaway-ew"></p>
+      <div class="grid two">
+        <div class="card">
+          <h3 data-i18n="cEwBkt">Frozen Test Incidence by Monthly Revenue YoY Bucket</h3>
+          <div class="svg-wrap" id="chart-ew-buckets"></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cEwTable">Out-of-Sample Model vs. Simple Rule Performance</h3>
+          <div class="table-scroll" tabindex="0" id="table-ew"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="sec-ai">
+      <h2 data-i18n="hAi">4. The 2024–2026 AI Divergence (AI-Levered vs. Broad/Mature)</h2>
+      <p class="takeaway" id="takeaway-ai"></p>
+      <div class="grid two">
+        <div class="card">
+          <h3 data-i18n="cAiRev">Top &amp; Bottom Firms by Revenue Growth (2023 Avg → 2026 YTD)</h3>
+          <div class="svg-wrap" id="chart-ai-rev"></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cAiDio">Median DIO Trajectory: AI-Levered vs. Broad/Mature</h3>
+          <div class="svg-wrap" id="chart-ai-dio"></div>
+          <div class="legend" id="legend-ai-dio"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="sec-firms">
+      <h2 id="firms-heading">5. Interactive 35-Company Scorecard Explorer</h2>
+      <div class="card">
+        <div class="filters">
+          <label class="pick">
+            <span data-i18n="lblTier">Tier:</span>
+            <select id="filter-tier"></select>
+          </label>
+          <label class="pick">
+            <span data-i18n="lblAi">Exposure:</span>
+            <select id="filter-ai"></select>
+          </label>
+          <label class="pick">
+            <span data-i18n="lblSearch">Search:</span>
+            <input id="filter-search" type="search" placeholder="2330, TSMC, 研華..." />
+          </label>
+          <span class="note" id="firm-count-note" style="margin:0;"></span>
+        </div>
+        <div class="table-scroll" tabindex="0" id="table-firms"></div>
+        <p class="note" id="firm-footnote"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span data-i18n="footText">100% real public data: MOPS IFRS quarterly filings &amp; monthly revenue (via FinMind), direct TWSE OpenAPI cross-check, and MOEA Department of Statistics (16361, 16362, 16367, 16368). Reconciled in Python &amp; DuckDB SQL.</span>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip" target="_blank" rel="noopener">GitHub Repository</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

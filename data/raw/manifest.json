@@ -1,0 +1,72 @@
+{
+  "moea_export_orders_ict": {
+    "source": "MOEA Department of Statistics",
+    "url": "https://service.moea.gov.tw/EE520/opendata/經濟部統計處_外銷訂單_資訊通訊產品.csv",
+    "bytes": 37598,
+    "sha256": "59024fde67070ef3a1bc210bf83fafc579ae8c51cf07628d45f562043d691a0b",
+    "downloaded_utc": "2026-12-08T08:09:34.795948+00:00"
+  },
+  "moea_export_orders_electronics": {
+    "source": "MOEA Department of Statistics",
+    "url": "https://service.moea.gov.tw/EE520/opendata/經濟部統計處_外銷訂單_電子產品.csv",
+    "bytes": 32972,
+    "sha256": "e0d803ae93daa61aa7dd65f70389f0297e40de6556f4e09e1f33f9f8cc52ac74",
+    "downloaded_utc": "2026-12-08T08:09:34.847384+00:00"
+  },
+  "moea_mfg_prod_index": {
+    "source": "MOEA Department of Statistics",
+    "url": "https://service.moea.gov.tw/EE520/opendata/經濟部統計處_製造業季節調整後生產量指數.csv",
+    "bytes": 1353455,
+    "sha256": "79654852ec0849571e05f2716902606ee2405b71c7429f906eeedbc690997754",
+    "downloaded_utc": "2026-12-08T08:09:35.074084+00:00"
+  },
+  "moea_mfg_inventory_ratio": {
+    "source": "MOEA Department of Statistics",
+    "url": "https://service.moea.gov.tw/EE520/opendata/經濟部統計處_製造業存貨率.csv",
+    "bytes": 878031,
+    "sha256": "dfb46a1272eb7dd327b60c2d78dd26b54b6870574aca57b62a45151d946c45c3",
+    "downloaded_utc": "2026-12-08T08:09:35.267028+00:00"
+  },
+  "twse_month_rev_latest": {
+    "source": "TWSE OpenAPI",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "bytes": 611239,
+    "sha256": "207a141d007bd0d37f1313bfdf09ee0b63b64d55ae04913e6112b1cc54e97edf",
+    "downloaded_utc": "2026-12-08T08:09:35.412095+00:00"
+  },
+  "twse_bs_latest": {
+    "source": "TWSE OpenAPI",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci",
+    "bytes": 897735,
+    "sha256": "f6f850afc0ac696c0a509b9d62afa4a26195427b75d16f7a56df4ad92d21f4fa",
+    "downloaded_utc": "2026-12-08T08:09:35.541862+00:00"
+  },
+  "twse_is_latest": {
+    "source": "TWSE OpenAPI",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci",
+    "bytes": 1426766,
+    "sha256": "01e0a9371b7eed5d65eabbe9773a7523e18fe2ba3993aef26b3c39019e13b685",
+    "downloaded_utc": "2026-12-08T08:09:35.713822+00:00"
+  },
+  "mops_monthly_revenue": {
+    "source": "Official MOPS monthly revenue (via FinMind)",
+    "rows": 3764,
+    "bytes": 167390,
+    "sha256": "15233560014e33cabb1b431f2bfcd52d29685d3b31c5ca57fbfc8c7aae4c4f52",
+    "downloaded_utc": "2026-12-08T08:10:28.051752+00:00"
+  },
+  "mops_balance_sheet": {
+    "source": "Official MOPS quarterly IFRS balance sheet lines (via FinMind)",
+    "rows": 11789,
+    "bytes": 788223,
+    "sha256": "e6ea74a2cc6f2879df2618dff654a7207323b645e8ead2d41606285669729abe",
+    "downloaded_utc": "2026-12-08T08:10:28.137063+00:00"
+  },
+  "mops_income_statement": {
+    "source": "Official MOPS quarterly IFRS income statement lines (via FinMind)",
+    "rows": 7338,
+    "bytes": 475993,
+    "sha256": "8fce155c9271ef662b598668dd60b7ec7abcc6fe57adf1fa3b2315fbe74e8933",
+    "downloaded_utc": "2026-12-08T08:10:28.189302+00:00"
+  }
+}

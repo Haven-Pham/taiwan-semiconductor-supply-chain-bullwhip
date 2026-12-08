@@ -1,0 +1,6 @@
+tier,tier_rank,physical_inv_firms,median_bullwhip_ratio,share_firms_bw_gt_1_pct,tier_aggregate_bullwhip,median_rev_yoy_std_pct,median_dio_days,median_dio_swing_days,latest_median_dio_days,latest_median_dso_days,latest_median_dpo_days,latest_median_ccc_days,latest_median_gm_pct
+T1_IC_Design,1,6,2.228,100.0,2.613,39.92,78.3,97.0,98.0,47.4,68.6,83.7,44.41
+T2_Foundry_Memory,2,7,1.335,71.4,1.797,21.68,77.2,43.2,95.6,47.6,34.7,103.2,66.41
+T3_OSAT_Equip,3,6,1.708,100.0,1.694,18.26,50.4,21.8,55.3,69.9,45.6,69.7,23.06
+T4_PCB_Components,4,7,1.488,100.0,2.024,26.95,61.6,18.5,61.0,68.0,70.9,88.3,34.08
+T5_ODM_EMS_IPC,5,7,1.269,85.7,1.188,19.91,56.1,18.5,51.2,48.8,64.3,41.5,5.9

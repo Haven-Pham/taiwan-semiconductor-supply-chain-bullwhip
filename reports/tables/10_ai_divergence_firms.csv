@@ -1,0 +1,34 @@
+stock_id,name_en,name_zh,tier,ai_exposure,rev_growth_23_to_26_pct,rev_growth_same_season_pct,dio_2023_avg,dio_2026_avg,dio_delta_23_to_26,gm_delta_23_to_26_pp,ccc_2026_avg,ccc_delta_23_to_26
+2408,Nanya Tech,南亞科,T2_Foundry_Memory,Broad_Mature,1083.3,1152.0,290.6,124.7,-166.0,92.36,113.7,-188.2
+6669,Wiwynn,緯穎,T5_ODM_EMS_IPC,AI_Levered,445.3,439.6,53.7,67.9,14.2,-0.87,46.0,-14.1
+5274,ASPEED,信驊,T1_IC_Design,AI_Levered,402.8,450.0,137.6,34.6,-103.0,6.03,21.6,-120.1
+2383,Elite Material (EMC),台光電,T4_PCB_Components,AI_Levered,356.0,397.0,56.6,66.7,10.1,6.81,70.1,-5.3
+3231,Wistron,緯創,T5_ODM_EMS_IPC,AI_Levered,344.5,354.2,64.1,55.5,-8.6,-2.34,57.7,-6.2
+2382,Quanta Computer,廣達,T5_ODM_EMS_IPC,AI_Levered,263.7,271.2,58.6,69.6,11.1,-2.97,50.5,-33.6
+2368,Gold Circuit (GCE),金像電,T4_PCB_Components,AI_Levered,224.7,240.2,92.4,74.5,-17.9,10.75,100.6,-22.3
+2344,Winbond,華邦電,T2_Foundry_Memory,Broad_Mature,220.7,223.2,156.5,116.5,-39.9,33.58,122.8,-36.2
+8021,Topoint,尖點科技,T3_OSAT_Equip,Broad_Mature,166.6,179.6,120.4,112.5,-7.8,18.25,150.2,-60.3
+2337,Macronix,旺宏,T2_Foundry_Memory,Broad_Mature,159.8,146.8,248.2,134.7,-113.5,34.38,129.6,-99.1
+2330,TSMC,台積電,T2_Foundry_Memory,AI_Levered,140.5,153.8,88.3,74.3,-14.0,12.36,79.8,-22.1
+2356,Inventec,英業達,T5_ODM_EMS_IPC,AI_Levered,92.3,92.0,39.3,46.2,6.9,-0.62,44.2,-1.6
+3189,Kinsus,景碩,T4_PCB_Components,Broad_Mature,89.5,97.2,50.4,55.1,4.7,2.12,71.3,-2.1
+2308,Delta Electronics,台達電,T4_PCB_Components,AI_Levered,79.3,79.2,103.5,102.8,-0.7,6.4,85.4,-16.9
+3037,Unimicron,欣興,T4_PCB_Components,AI_Levered,70.4,69.7,45.6,55.3,9.6,4.37,70.2,-8.6
+2317,Hon Hai (Foxconn),鴻海,T5_ODM_EMS_IPC,AI_Levered,65.8,77.7,51.2,49.6,-1.6,-0.2,40.9,-7.9
+3661,Alchip,世芯-KY,T1_IC_Design,AI_Levered,65.7,78.2,145.5,261.2,115.6,12.16,250.6,109.0
+2327,Yageo,國巨,T4_PCB_Components,Broad_Mature,63.7,64.7,130.9,119.0,-12.0,5.73,115.3,-14.2
+2395,Advantech,研華,T5_ODM_EMS_IPC,Broad_Mature,63.0,59.7,113.1,99.8,-13.3,-2.69,80.2,-31.9
+2379,Realtek,瑞昱,T1_IC_Design,Broad_Mature,56.5,53.9,126.2,114.1,-12.1,5.13,86.0,-37.5
+5347,VIS (Vanguard),世界先進,T2_Foundry_Memory,Broad_Mature,48.0,48.5,81.9,72.7,-9.2,4.35,103.4,-18.7
+2454,MediaTek,聯發科,T1_IC_Design,AI_Levered,44.4,54.5,100.0,105.6,5.7,-1.54,90.4,-7.2
+8150,ChipMOS,南茂,T3_OSAT_Equip,Broad_Mature,41.8,45.4,58.4,66.4,8.0,1.38,129.9,2.5
+3711,ASE Technology,日月光投控,T3_OSAT_Equip,AI_Levered,39.5,44.5,60.0,47.2,-12.8,5.32,54.2,-17.4
+6196,Marketech (MIC),帆宣,T3_OSAT_Equip,AI_Levered,36.0,39.9,51.1,68.8,17.7,3.91,53.6,7.7
+2449,KYEC,京元電子,T3_OSAT_Equip,AI_Levered,35.2,36.5,20.3,28.4,8.1,5.23,67.7,-16.1
+6239,Powertech (PTI),力成,T3_OSAT_Equip,Broad_Mature,32.1,35.7,55.5,36.5,-18.9,3.95,76.9,-31.6
+8046,Nan Ya PCB,南電,T4_PCB_Components,Broad_Mature,29.8,24.9,53.0,55.3,2.3,4.73,111.1,22.2
+2303,UMC,聯電,T2_Foundry_Memory,Broad_Mature,22.2,21.7,86.4,75.4,-11.0,-3.05,106.9,-7.7
+3035,Faraday,智原,T1_IC_Design,Broad_Mature,6.6,4.6,106.1,70.7,-35.4,0.65,0.6,-86.0
+3034,Novatek,聯詠,T1_IC_Design,Broad_Mature,-0.1,-0.6,58.2,69.3,11.1,-1.06,69.0,13.0
+4938,Pegatron,和碩,T5_ODM_EMS_IPC,Broad_Mature,-3.7,-0.8,45.4,43.2,-2.2,0.78,26.4,-16.7
+6488,GlobalWafers,環球晶,T2_Foundry_Memory,Broad_Mature,-16.8,-18.2,75.6,90.3,14.7,-16.86,120.0,30.3
