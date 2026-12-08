@@ -119,3 +119,6 @@ a { color: var(--accent); }
   .kpis { grid-template-columns: 1fr; }
 }
 .ci { font-size: 0.78em; color: var(--soft); font-weight: 400; }
+#table-ew table.compact th { white-space: normal; vertical-align: bottom; line-height: 1.25; }
+#table-ew table.compact th, #table-ew table.compact td { padding: 6px 5px; }
+#table-ew table.compact td:first-child { min-width: 104px; }
