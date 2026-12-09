@@ -103,7 +103,7 @@ For both DIO tasks every alert's lift stays above `1×` at the 95% lower bound (
 
 - **[Interactive Benchmark Dashboard](https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/):** Bilingual EN / 繁體中文 dashboard (zero CDN) with regime CCC selector, 5-tier bullwhip & DIO charts, out-of-sample monthly signal scorecard, AI divergence, and searchable 35-company explorer.
 - **[Executed Analysis Notebook](notebooks/taiwan_semiconductor_bullwhip.ipynb):** Full empirical analysis, DuckDB SQL queries, tables, and charts.
-- **[Excel Benchmark Workbook](reports/Taiwan_Semiconductor_Bullwhip_Benchmark.xlsx):** 9 tabs (incl. `Tier_Significance`) with live cross-sheet Excel formulas (`COUNTA`, `COUNTIF`, `AVERAGEIF`, `MAX`, `MIN`, `CCC` identity check) and embedded hero chart.
+- **[Excel Benchmark Workbook](reports/Taiwan_Semiconductor_Bullwhip_Benchmark.xlsx):** 9 tabs (incl. `Tier_Significance`) with live cross-sheet Excel formulas (`COUNTA`, `COUNTIF`, `AVERAGEIF`, `MAX`, `MIN`, `INDEX`/`MATCH`, `CCC` identity check) and embedded hero chart.
 - **[DuckDB SQL Layer](sql/):** 4 SQL scripts (`01_schema.sql` → `04_reconciliation_and_divergence.sql`) independently verified against Python in `pytest`.
 - **[Figures](reports/figures/) and [13 Result Tables](reports/tables/)** (table 13 holds the tier significance tests).
 
