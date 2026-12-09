@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import pandas as pd
 from openpyxl import Workbook
+from openpyxl.worksheet.formula import ArrayFormula
 from openpyxl.drawing.image import Image as XLImage
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
@@ -167,13 +168,16 @@ def build_workbook() -> Path:
         ("Working Capital", "Leanest Tier Median CCC (T5: ODM / EMS)", f"=MIN(Tier_Bullwhip_CCC!M2:M{tier_last})", '0.0" days"', "Tier_Bullwhip_CCC"),
         ("Monthly Signal", "Pre-Filing DIO +10d Alert Precision (OOS 2024–26)", f"=Monthly_Rev_Signal!{ew_prec_col}3", '0.00"%"', "Monthly_Rev_Signal"),
         ("Monthly Signal", "Pre-Filing DIO +10d Alert Lift vs. Base Rate", f"=Monthly_Rev_Signal!{ew_lift_col}3", '0.00"x"', "Monthly_Rev_Signal"),
-        ("AI Divergence", "AI-Levered Mean Rev Growth (note: Median = +85.8%)", f'=AVERAGEIF(AI_Divergence!{ai_exp_col}2:{ai_exp_col}{ai_last}, "AI_Levered", AI_Divergence!{ai_rev_col}2:{ai_rev_col}{ai_last})', '+0.0"%";-0.0"%"', "AI_Divergence"),
-        ("AI Divergence", "Broad/Mature Mean Rev Growth (note: Median = +48.0%)", f'=AVERAGEIF(AI_Divergence!{ai_exp_col}2:{ai_exp_col}{ai_last}, "Broad_Mature", AI_Divergence!{ai_rev_col}2:{ai_rev_col}{ai_last})', '+0.0"%";-0.0"%"', "AI_Divergence"),
+        ("AI Divergence", "AI-Levered Median Rev Growth (2023 avg → 2026 YTD)", f'=MEDIAN(IF(AI_Divergence!{ai_exp_col}2:{ai_exp_col}{ai_last}="AI_Levered", AI_Divergence!{ai_rev_col}2:{ai_rev_col}{ai_last}))', '+0.0"%";-0.0"%"', "AI_Divergence"),
+        ("AI Divergence", "Broad/Mature Median Rev Growth (2023 avg → 2026 YTD)", f'=MEDIAN(IF(AI_Divergence!{ai_exp_col}2:{ai_exp_col}{ai_last}="Broad_Mature", AI_Divergence!{ai_rev_col}2:{ai_rev_col}{ai_last}))', '+0.0"%";-0.0"%"', "AI_Divergence"),
     ]
     for idx, (pil, met, form, fmt, src) in enumerate(exec_rows, start=6):
         ws_exec.cell(idx, 1, pil).font = BOLD_FONT
         ws_exec.cell(idx, 2, met).font = BODY_FONT
         vc = ws_exec.cell(idx, 3, form)
+        if form.startswith("=MEDIAN(IF("):
+            # MEDIAN(IF(...)) must be a CSE array formula, or older Excel applies implicit intersection
+            vc.value = ArrayFormula(f"C{idx}", form)
         vc.font = BOLD_FONT
         vc.fill = SUB_FILL
         vc.number_format = fmt
