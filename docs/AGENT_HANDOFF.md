@@ -1,9 +1,11 @@
 # Agent Handoff — Project B (`taiwan-semiconductor-supply-chain-bullwhip`)
 
-**Prepared for:** Claude (Code Review, Git Commit & Push / GitHub Pages Deploy)
+**Prepared for:** Claude (Code Review, Git Commit & Push / GitHub Pages Deploy) — ✅ done, see §5–§6
 **Prepared by:** Antigravity (`/build-qa` full cycle completed)
 **Repository:** `c:\Users\haven\OneDrive\Documents\GitHub\taiwan-semiconductor-supply-chain-bullwhip`
-**Git State:** Intentionally **uncommitted** per user instruction (`"Commit hãy để cho claude nhé"`).
+**Git State:** Committed and pushed by Claude on branch `main` (`https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip`).
+**Live Dashboard:** `https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/`
+**Last revised:** 2026-12-09 (Claude, after release).
 
 ---
 
@@ -75,3 +77,19 @@ Claude reviewed the full build before the first commit. Engineering, data reconc
 - **SQL:** no `ORDER BY` inside views (callers sort); explicit columns instead of `f.*`; `INSERT ... BY NAME` in the warehouse loader.
 - **Release:** branch `main` (workflows trigger on `main`); actions upgraded to `checkout@v7`, `setup-python@v7`, `configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`; `requirements.lock` converted from UTF-16 to UTF-8; `requires-python >=3.12`.
 - **Data policy:** `data/raw/` and `data/processed/` (including `tw_bullwhip.duckdb`, ~1.8 MB) are committed so the notebook and CI run without network access. Only DuckDB WAL/tmp files are gitignored.
+
+---
+
+## 6. Release & Live Dashboard Verification (2026-12-08 → 2026-12-09)
+
+- **Commits on `main`:** `1e61e64` full build with the §5 review fixes → `9880158` dashboard UI fixes.
+- **Workflows:** `Reproducibility check` (`ci.yml`) and `Deploy Benchmark Dashboard` (`pages.yml`) are green on both commits. `pages.yml` only runs when `dashboard/**`, `scripts/build_dashboard.py` or the workflow itself changes, so a docs-only push does not redeploy Pages.
+- **Dashboard UI fixes (`9880158`):**
+  - Early-warning (OOS) table fits on desktop: the `n` column was dropped (n now sits in the Base header), headers wrap (`#table-ew table.compact th { white-space: normal }`), and AUC/precision CIs sit on a smaller sub-line (`.ci`).
+  - Removed a stray `))` and doubled zh-Hant parentheses in the dashboard text.
+- **Live checks (headless Chrome via CDP, 2026-12-09):**
+  - `dashboard/app.js`, `style.css`, `index.html` and `data.json` served by Pages are byte-identical to `git show HEAD:dashboard/<file>` (compare against `HEAD`, not the CRLF working copy on Windows).
+  - Desktop 1440 px EN/light and zh-Hant/dark, mobile 390 px: `0` JS/console/network errors, `0` page overflow, no `undefined`/`NaN`/`null` text, no empty charts, all `35` firm rows and `4` early-warning rows render. On mobile the early-warning table scrolls horizontally inside its own `.table-scroll` box.
+  - Interactions: tier filter `T1_IC_Design` → `7` rows; search `2330` → `1` row; `3` regime buttons work.
+- **Local checks:** `.venv\Scripts\python.exe -m pytest -q` → `7 passed`.
+- **Data policy:** `data/raw/` and `data/processed/` (including `tw_bullwhip.duckdb`) are committed so CI and the notebook run without network access.
