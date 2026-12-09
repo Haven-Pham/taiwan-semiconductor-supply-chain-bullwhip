@@ -5,7 +5,7 @@
 **Repository:** `c:\Users\haven\OneDrive\Documents\GitHub\taiwan-semiconductor-supply-chain-bullwhip`
 **Git State:** Committed and pushed by Claude on branch `main` (`https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip`).
 **Live Dashboard:** `https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/`
-**Last revised:** 2026-12-09 (Claude, after release).
+**Last revised:** 2026-12-09 (Claude, post-release audit of README, notebook and Excel, §7).
 
 ---
 
@@ -56,7 +56,7 @@ All findings from the independent QA Auditor subagent and live headless Chrome C
 3. **Independent DuckDB SQL verification:** `fact_quarterly_ifrs` loads `2018Q1+` raw IFRS rows (no precomputed `prev_inventory_ntd`); `sql/02_working_capital_ccc.sql` computes all 3 `LAG()` windows independently and matches Python across all `1,085/1,085` rows (`test_duckdb_sql_exact_reconciliation_all_1085_rows`).
 4. **Balanced tier-aggregate bullwhip:** Filters to quarters where all tier firms report, preventing `3711` ASE's `2018Q2` formation from distorting `T3` aggregate variance.
 5. **Visual, Accessibility & Localization Polish:** Fixed WCAG contrast pills on CCC markers, negative AI bar label placement, CJK font fallback in matplotlib figures, `3264` Ardentec null-payable hygiene (`N/A*`), zh-Hant revenue unit formatting (`億` = `10×` `B`), and compact 7-column OOS table layout.
-6. **Excel Benchmark Workbook (`reports/Taiwan_Semiconductor_Bullwhip_Benchmark.xlsx`):** 9 tabs (incl. `Tier_Significance`), `stock_id` stored as text (`@`), `AutoFilter A1:U36`, `14` live formulas on `Executive_Summary`, and `35` live CCC identity checks (`Firm_Scorecard_35!U2:U36`).
+6. **Excel Benchmark Workbook (`reports/Taiwan_Semiconductor_Bullwhip_Benchmark.xlsx`):** 9 tabs (incl. `Tier_Significance`), `stock_id` stored as text (`@`), `AutoFilter A1:U36`, `14` live formulas on `Executive_Summary` (AI-group revenue growth as `MEDIAN(IF())` array formulas, see §7), and `35` live CCC identity checks (`Firm_Scorecard_35!U2:U36`).
 
 ---
 
@@ -93,3 +93,15 @@ Claude reviewed the full build before the first commit. Engineering, data reconc
   - Interactions: tier filter `T1_IC_Design` → `7` rows; search `2330` → `1` row; `3` regime buttons work.
 - **Local checks:** `.venv\Scripts\python.exe -m pytest -q` → `7 passed`.
 - **Data policy:** `data/raw/` and `data/processed/` (including `tw_bullwhip.duckdb`) are committed so CI and the notebook run without network access.
+
+---
+
+## 7. Post-Release Audit of README, Notebook & Excel (2026-12-09)
+
+- **Commits:** `281af44` this handoff updated for the release → `73b20c1` README Excel-formula list → `80753fa` Excel medians. CI is green on each. Pages did not redeploy, because none of them touched `dashboard/**`.
+- **README:** every figure was checked against `summary_kpis.json` and `reports/tables/07_monthly_rev_early_warning_oos.csv` and matches. This covers the tier table, tier tests, all early-warning AUC/CI/hit counts/lifts, the `1.06×–1.35×` DIO lift lower bounds, the `37–75` alert counts, and AI robustness. The 13 tables, 6 figures, 4 SQL files, 7 tests and all links were also checked. Only the Excel formula list changed (`INDEX`/`MATCH`, then `AVERAGEIF` → `MEDIAN(IF())`).
+- **Notebook:** all 7 code cells executed, `0` errors, `0` stderr output, `6` figures embedded.
+- **Excel.** The audit opened the workbook in Microsoft Excel 16 and ran a full recalculation, because openpyxl stores no cached results. All 49 formulas evaluate without errors:
+  - The `INDEX`/`MATCH` cells return KW `p = 0.2454` and Spearman `p = 0.0003`.
+  - `Firm_Scorecard_35!U` returns `33` PASS and `2` N/A (eMemory, Ardentec).
+- **Fix (`80753fa`, `scripts/build_excel_report.py`):** `Executive_Summary` rows 18–19 used `AVERAGEIF`. The Nanya `+1,083%` outlier pulls those means to `169%` vs `121%`. They now use `MEDIAN(IF())` and return **`+85.8%`** vs **`+48.0%`**, matching README, notebook and dashboard. The formulas are written as openpyxl `ArrayFormula` (CSE) so that older Excel does not apply implicit intersection. `pytest` → `7 passed`.
