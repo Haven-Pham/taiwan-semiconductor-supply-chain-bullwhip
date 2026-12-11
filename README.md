@@ -6,7 +6,7 @@
 ![DuckDB SQL](https://img.shields.io/badge/DuckDB-SQL-FFF000?logoColor=black)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-**[Open the interactive benchmark dashboard](https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/)** (English / 繁體中文, zero external CDN dependencies)
+**[Open the interactive benchmark dashboard](https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/)** (English / 繁體中文, zero external CDN dependencies) · [繁體中文摘要](#繁體中文摘要)
 
 ## Overview
 
@@ -120,3 +120,13 @@ python scripts/run_notebook.py          # rebuild & execute notebook
 python scripts/build_excel_report.py    # rebuild Excel Benchmark Workbook
 python scripts/build_dashboard.py       # rebuild dashboard/data.json
 ```
+
+## 繁體中文摘要
+
+本專案以官方公開資料（MOPS 財報與月營收、TWSE OpenAPI、經濟部統計處）分析五個層級共 35 家台灣上市櫃半導體與電子公司（2019Q1–2026Q3）。
+
+- **長鞭效應幾乎普遍，但層級差異不顯著：** 33 家有實體庫存的公司中有 30 家（90.9%）長鞭比率大於 1，各層級中位數差異未達顯著（Kruskal-Wallis p = 0.25）。
+- **逐層遞減的是 2022–23 年的庫存擺幅：** IC 設計 DIO 增加 97.0 天，ODM/EMS 僅 18.5 天（Spearman ρ = −0.59，p = 0.0003）。
+- **營運資金：** 2026Q3 晶圓代工與記憶體的現金轉換週期中位數最長（103.2 天），ODM/EMS 最短（41.5 天，毛利率 5.9%）。
+- **月營收預警（2024–2026 嚴格樣本外）：** AUC 0.538–0.595，信賴區間皆包含 0.5；模型前四分之一警示命中 18/54（33.3%，基準 16.5%，提升 2.02 倍）。適合作為初步篩選，而非預測。
+- **AI 分歧：** 被歸為 AI 相關的公司營收成長 +85.8%，成熟同業 +48.0%（p = 0.024）。分類為事後設定，屬描述性結果。
